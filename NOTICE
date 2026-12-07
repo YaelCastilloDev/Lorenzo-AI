@@ -1,0 +1,18 @@
+Lorenzo-AI
+Copyright (c) 2026 Yael Castillo
+
+This project is licensed under the Business Source License 1.1 (see LICENSE),
+with a Change Date of 2030-12-06 and a Change License of the GNU Affero General
+Public License, Version 3.0 or any later version (AGPL-3.0-or-later).
+
+--------------------------------------------------------------------------------
+
+Upstream / Third-Party Notice
+
+This project is based on the Vercel AI Chatbot template:
+Copyright 2024 Vercel, Inc.
+
+The upstream Vercel AI Chatbot template portions were originally licensed under
+the Apache License, Version 2.0. Pursuant to Section 4 of the Apache License,
+Version 2.0, the original copyright notice is retained here and a copy of the
+Apache License, Version 2.0 is provided in LICENSE-APACHE.

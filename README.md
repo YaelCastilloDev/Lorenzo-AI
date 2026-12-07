@@ -69,3 +69,15 @@ pnpm dev
 ```
 
 Your app template should now be running on [localhost:3000](http://localhost:3000).
+
+## License
+
+Lorenzo-AI is licensed under the **Business Source License 1.1** ([`LICENSE`](LICENSE)).
+
+- **Licensor:** Yael Castillo
+- **Additional Use Grant:** Internal production use is permitted, provided you do not offer, host, distribute, or make the software available to third parties as a hosted, managed, or Software-as-a-Service (SaaS) offering or commercial service.
+- **Change Date:** `2030-12-06`
+- **Change License:** GNU Affero General Public License, Version 3.0 or any later version (`AGPL-3.0-or-later`)
+
+This project is derived from the [Vercel AI Chatbot](https://github.com/vercel/ai-chatbot) template (`Copyright 2024 Vercel, Inc.`), originally licensed under the Apache License, Version 2.0. Upstream copyright notices and license terms are preserved in [`NOTICE`](NOTICE) and [`LICENSE-APACHE`](LICENSE-APACHE).
+
